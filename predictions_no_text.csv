@@ -1,0 +1,414 @@
+tweet_id,airline,negativereason,negativereason_confidence,pred_haiku,pred_haiku_stop,pred_sonnet,pred_sonnet_stop
+569960248548593665,Southwest,Bad Flight,0.7093,Bad Flight,end_turn,Bad Flight,end_turn
+569721972600528897,United,Bad Flight,1.0,Customer Service Issue,end_turn,Bad Flight,end_turn
+569579478168547328,US Airways,Bad Flight,1.0,Bad Flight,end_turn,Bad Flight,end_turn
+569219456506814464,Southwest,Bad Flight,0.7231,Bad Flight,end_turn,Bad Flight,end_turn
+569868010665611265,Southwest,Bad Flight,0.7081,Bad Flight,end_turn,Bad Flight,end_turn
+569427993958883328,United,Bad Flight,1.0,Bad Flight,end_turn,Bad Flight,end_turn
+567882458357714944,United,Bad Flight,1.0,Bad Flight,end_turn,Bad Flight,end_turn
+569977521690669056,American,Bad Flight,1.0,Bad Flight,end_turn,Bad Flight,end_turn
+567716403117957120,United,Bad Flight,1.0,Bad Flight,end_turn,Bad Flight,end_turn
+568574960035360768,Southwest,Bad Flight,1.0,Bad Flight,end_turn,Bad Flight,end_turn
+567845998166339584,Delta,Bad Flight,1.0,Bad Flight,end_turn,Bad Flight,end_turn
+570057521353764864,United,Bad Flight,1.0,Bad Flight,end_turn,Bad Flight,end_turn
+569308775435390976,United,Bad Flight,1.0,Bad Flight,end_turn,Bad Flight,end_turn
+570240043022991361,United,Bad Flight,1.0,Bad Flight,end_turn,Bad Flight,end_turn
+569690626293305344,United,Bad Flight,1.0,Bad Flight,end_turn,Bad Flight,end_turn
+568170405552205824,United,Bad Flight,0.7047,Bad Flight,end_turn,Bad Flight,end_turn
+570230559693078528,American,Bad Flight,1.0,Bad Flight,end_turn,Bad Flight,end_turn
+570288961064710145,Southwest,Bad Flight,0.702,longlines,end_turn,Late Flight,end_turn
+568180525644398593,United,Bad Flight,1.0,Late Flight,end_turn,Late Flight,end_turn
+570305063052283904,American,Bad Flight,1.0,Bad Flight,end_turn,Bad Flight,end_turn
+569497031322030081,United,Bad Flight,1.0,Bad Flight,end_turn,Bad Flight,end_turn
+568775146703589376,US Airways,Bad Flight,0.7053,Late Flight,end_turn,Late Flight,end_turn
+569596665864130562,United,Bad Flight,1.0,Bad Flight,end_turn,Bad Flight,end_turn
+568058820376854528,US Airways,Bad Flight,1.0,Bad Flight,end_turn,Bad Flight,end_turn
+567851275599110144,US Airways,Bad Flight,1.0,Bad Flight,end_turn,Bad Flight,end_turn
+569856784086777856,American,Bad Flight,0.714,Flight Booking Problems,end_turn,Bad Flight,end_turn
+567843889748418560,Delta,Bad Flight,1.0,Bad Flight,end_turn,Bad Flight,end_turn
+568959170730266624,Delta,Bad Flight,1.0,Bad Flight,end_turn,Bad Flight,end_turn
+568882079091400705,United,Bad Flight,1.0,Bad Flight,end_turn,Bad Flight,end_turn
+569496919036305408,United,Bad Flight,1.0,Late Flight,end_turn,Late Flight,end_turn
+569665976062644224,United,Bad Flight,1.0,Bad Flight,end_turn,Bad Flight,end_turn
+569935135132426240,United,Bad Flight,1.0,Bad Flight,end_turn,Bad Flight,end_turn
+567811268900556802,United,Bad Flight,1.0,Bad Flight,end_turn,Flight Booking Problems,end_turn
+570063450174464000,United,Bad Flight,1.0,Late Flight,end_turn,Bad Flight,end_turn
+568925709189705728,United,Bad Flight,1.0,Bad Flight,end_turn,Bad Flight,end_turn
+568574059652489217,Delta,Bad Flight,1.0,Bad Flight,end_turn,Bad Flight,end_turn
+568801277984944128,United,Bad Flight,0.708,Bad Flight,end_turn,Bad Flight,end_turn
+569580197709783040,United,Bad Flight,1.0,Bad Flight,end_turn,Bad Flight,end_turn
+569247769166266368,Virgin America,Bad Flight,0.7053,Bad Flight,end_turn,Bad Flight,end_turn
+569411383265075203,United,Bad Flight,1.0,Bad Flight,end_turn,Bad Flight,end_turn
+568795462125428736,US Airways,Bad Flight,1.0,Late Flight,end_turn,Late Flight,end_turn
+568391382496378880,Southwest,Bad Flight,1.0,Bad Flight,end_turn,Bad Flight,end_turn
+568389719093940224,Southwest,Bad Flight,1.0,Bad Flight,end_turn,Late Flight,end_turn
+569864108134301697,United,Bad Flight,0.7003,Bad Flight,end_turn,Bad Flight,end_turn
+570188684881821696,United,Bad Flight,1.0,Bad Flight,end_turn,Flight Booking Problems,end_turn
+568629791869394945,Southwest,Bad Flight,1.0,Bad Flight,end_turn,Late Flight,end_turn
+570304544128815104,American,Bad Flight,1.0,Late Flight,end_turn,Late Flight,end_turn
+569923221341908992,American,Bad Flight,1.0,Bad Flight,end_turn,Bad Flight,end_turn
+569904370361483264,Southwest,Bad Flight,0.7057,Bad Flight,end_turn,Bad Flight,end_turn
+567869962800472064,Delta,Bad Flight,1.0,Bad Flight,end_turn,Bad Flight,end_turn
+569608282442047488,American,Cancelled Flight,1.0,Cancelled Flight,end_turn,Cancelled Flight,end_turn
+568848699960332288,United,Cancelled Flight,1.0,Cancelled Flight,end_turn,Cancelled Flight,end_turn
+567793635892174848,Southwest,Cancelled Flight,1.0,Cancelled Flight,end_turn,Cancelled Flight,end_turn
+569812898815614977,United,Cancelled Flight,1.0,Cancelled Flight,end_turn,Cancelled Flight,end_turn
+569860082965426176,American,Cancelled Flight,1.0,Cancelled Flight,end_turn,Cancelled Flight,end_turn
+569901979151024129,American,Cancelled Flight,1.0,Cancelled Flight,end_turn,Cancelled Flight,end_turn
+568965309505380352,Southwest,Cancelled Flight,1.0,Cancelled Flight,end_turn,Cancelled Flight,end_turn
+569100490027499520,Southwest,Cancelled Flight,1.0,Cancelled Flight,end_turn,Cancelled Flight,end_turn
+569615410720432128,American,Cancelled Flight,1.0,Cancelled Flight,end_turn,Cancelled Flight,end_turn
+568926999680569344,Southwest,Cancelled Flight,1.0,Cancelled Flight,end_turn,Cancelled Flight,end_turn
+569631375487139841,American,Cancelled Flight,1.0,Cancelled Flight,end_turn,Customer Service Issue,end_turn
+569149498183659520,United,Cancelled Flight,1.0,Cancelled Flight,end_turn,Cancelled Flight,end_turn
+569168473194041344,Delta,Cancelled Flight,1.0,Cancelled Flight,end_turn,Cancelled Flight,end_turn
+570044497330987008,American,Cancelled Flight,1.0,Cancelled Flight,end_turn,Cancelled Flight,end_turn
+569605942318231553,United,Cancelled Flight,1.0,Customer Service Issue,end_turn,Customer Service Issue,end_turn
+569244182155534336,Southwest,Cancelled Flight,1.0,Cancelled Flight,end_turn,Cancelled Flight,end_turn
+568789267180331008,US Airways,Cancelled Flight,1.0,Cancelled Flight,end_turn,Cancelled Flight,end_turn
+569079375296999424,United,Cancelled Flight,1.0,Cancelled Flight,end_turn,Cancelled Flight,end_turn
+570271792314617857,United,Cancelled Flight,1.0,Cancelled Flight,end_turn,Cancelled Flight,end_turn
+568156002941415425,US Airways,Cancelled Flight,1.0,Cancelled Flight,end_turn,Cancelled Flight,end_turn
+567905194563997696,US Airways,Cancelled Flight,1.0,Cancelled Flight,end_turn,Cancelled Flight,end_turn
+569319723889876993,US Airways,Cancelled Flight,1.0,Cancelled Flight,end_turn,Cancelled Flight,end_turn
+570037998773018624,Delta,Cancelled Flight,1.0,Cancelled Flight,end_turn,Cancelled Flight,end_turn
+569330683623186433,United,Cancelled Flight,1.0,Cancelled Flight,end_turn,Cancelled Flight,end_turn
+569248055817404416,Southwest,Cancelled Flight,1.0,Cancelled Flight,end_turn,Cancelled Flight,end_turn
+569253270356664322,Delta,Cancelled Flight,1.0,Cancelled Flight,end_turn,Cancelled Flight,end_turn
+569211825218318336,Southwest,Cancelled Flight,1.0,Cancelled Flight,end_turn,Cancelled Flight,end_turn
+569691648579338240,American,Cancelled Flight,1.0,Cancelled Flight,end_turn,Cancelled Flight,end_turn
+569754550187352064,American,Cancelled Flight,1.0,Cancelled Flight,end_turn,Customer Service Issue,end_turn
+569135011322064897,US Airways,Cancelled Flight,1.0,Cancelled Flight,end_turn,Cancelled Flight,end_turn
+569372947720179714,Southwest,Cancelled Flight,1.0,Cancelled Flight,end_turn,Cancelled Flight,end_turn
+569463954155700224,US Airways,Cancelled Flight,1.0,Customer Service Issue,end_turn,Customer Service Issue,end_turn
+570300915418320897,American,Cancelled Flight,1.0,Cancelled Flight,end_turn,Cancelled Flight,end_turn
+567791389011910656,United,Cancelled Flight,1.0,Cancelled Flight,end_turn,Cancelled Flight,end_turn
+569592177312923650,American,Cancelled Flight,1.0,Cancelled Flight,end_turn,Cancelled Flight,end_turn
+568782924302065665,United,Cancelled Flight,1.0,Cancelled Flight,end_turn,Cancelled Flight,end_turn
+569917824078090242,American,Cancelled Flight,1.0,Cancelled Flight,end_turn,Cancelled Flight,end_turn
+570268420140244992,American,Cancelled Flight,1.0,Cancelled Flight,end_turn,Cancelled Flight,end_turn
+570202097041305600,American,Cancelled Flight,1.0,Cancelled Flight,end_turn,Cancelled Flight,end_turn
+569591533617307648,American,Cancelled Flight,1.0,Cancelled Flight,end_turn,Cancelled Flight,end_turn
+569870036992593920,US Airways,Cancelled Flight,1.0,Cancelled Flight,end_turn,Cancelled Flight,end_turn
+569176969872605184,Southwest,Cancelled Flight,1.0,Cancelled Flight,end_turn,Cancelled Flight,end_turn
+568779794902614016,United,Cancelled Flight,1.0,Cancelled Flight,end_turn,Cancelled Flight,end_turn
+568887455044259842,United,Cancelled Flight,1.0,Cancelled Flight,end_turn,Cancelled Flight,end_turn
+569745645956771840,United,Cancelled Flight,1.0,Cancelled Flight,end_turn,Cancelled Flight,end_turn
+569660864653099009,Southwest,Cancelled Flight,1.0,Cancelled Flight,end_turn,Cancelled Flight,end_turn
+567753071833665536,US Airways,Cancelled Flight,1.0,Cancelled Flight,end_turn,Late Flight,end_turn
+568795875612463104,United,Cancelled Flight,1.0,Cancelled Flight,end_turn,Cancelled Flight,end_turn
+569529813121290240,US Airways,Cancelled Flight,1.0,Cancelled Flight,end_turn,Cancelled Flight,end_turn
+569616573905936384,American,Cancelled Flight,1.0,Cancelled Flight,end_turn,Cancelled Flight,end_turn
+569348678911021056,Southwest,Customer Service Issue,1.0,Customer Service Issue,end_turn,Customer Service Issue,end_turn
+568598334643916800,US Airways,Customer Service Issue,0.7023,Customer Service Issue,end_turn,Customer Service Issue,end_turn
+569903088632352769,American,Customer Service Issue,1.0,Customer Service Issue,end_turn,Customer Service Issue,end_turn
+568862907850743808,United,Customer Service Issue,1.0,Customer Service Issue,end_turn,Customer Service Issue,end_turn
+569289254616076288,US Airways,Customer Service Issue,1.0,Customer Service Issue,end_turn,Customer Service Issue,end_turn
+568417260668379136,Delta,Customer Service Issue,1.0,Customer Service Issue,end_turn,Customer Service Issue,end_turn
+568087744078954497,United,Customer Service Issue,1.0,Customer Service Issue,end_turn,Customer Service Issue,end_turn
+569915992303730689,United,Customer Service Issue,1.0,Customer Service Issue,end_turn,Customer Service Issue,end_turn
+569944281512685570,American,Customer Service Issue,0.9241,Customer Service Issue,end_turn,Customer Service Issue,end_turn
+570054574389788672,United,Customer Service Issue,1.0,Customer Service Issue,end_turn,Customer Service Issue,end_turn
+568484777336172546,United,Customer Service Issue,1.0,Flight Booking Problems,end_turn,Customer Service Issue,end_turn
+570224719011704832,Southwest,Customer Service Issue,1.0,Customer Service Issue,end_turn,Customer Service Issue,end_turn
+570063107701272576,American,Customer Service Issue,1.0,Flight Booking Problems,end_turn,Flight Booking Problems,end_turn
+569831634817708032,American,Customer Service Issue,1.0,Customer Service Issue,end_turn,Customer Service Issue,end_turn
+567738065595019265,Southwest,Customer Service Issue,1.0,Customer Service Issue,end_turn,Customer Service Issue,end_turn
+568809327298883584,US Airways,Customer Service Issue,1.0,Customer Service Issue,end_turn,Customer Service Issue,end_turn
+569016588411789312,US Airways,Customer Service Issue,1.0,Flight Booking Problems,end_turn,Customer Service Issue,end_turn
+570289587794407425,Delta,Customer Service Issue,1.0,Customer Service Issue,end_turn,Customer Service Issue,end_turn
+569758473535164416,American,Customer Service Issue,1.0,Customer Service Issue,end_turn,Customer Service Issue,end_turn
+569986794797842433,US Airways,Customer Service Issue,1.0,Customer Service Issue,end_turn,Customer Service Issue,end_turn
+567806786331234305,Southwest,Customer Service Issue,1.0,Customer Service Issue,end_turn,Customer Service Issue,end_turn
+569015470025793536,US Airways,Customer Service Issue,1.0,Customer Service Issue,end_turn,Customer Service Issue,end_turn
+567729904788054017,Southwest,Customer Service Issue,1.0,Customer Service Issue,end_turn,Customer Service Issue,end_turn
+569906598472228864,United,Customer Service Issue,1.0,Customer Service Issue,end_turn,Customer Service Issue,end_turn
+569835918955143168,American,Customer Service Issue,1.0,Customer Service Issue,end_turn,Customer Service Issue,end_turn
+569191845219209217,US Airways,Customer Service Issue,1.0,Customer Service Issue,end_turn,Customer Service Issue,end_turn
+569971637296082945,American,Customer Service Issue,1.0,Customer Service Issue,end_turn,Customer Service Issue,end_turn
+569688245019111425,American,Customer Service Issue,1.0,Customer Service Issue,end_turn,Customer Service Issue,end_turn
+570287210219606016,Delta,Customer Service Issue,1.0,Customer Service Issue,end_turn,Customer Service Issue,end_turn
+569989745503297536,US Airways,Customer Service Issue,1.0,Customer Service Issue,end_turn,Customer Service Issue,end_turn
+568086184888561664,Southwest,Customer Service Issue,1.0,Customer Service Issue,end_turn,Customer Service Issue,end_turn
+569642742852268032,American,Customer Service Issue,1.0,Customer Service Issue,end_turn,Customer Service Issue,end_turn
+567842647739654144,US Airways,Customer Service Issue,1.0,Customer Service Issue,end_turn,Customer Service Issue,end_turn
+569860103341518849,American,Customer Service Issue,1.0,Customer Service Issue,end_turn,Customer Service Issue,end_turn
+569805215605456896,United,Customer Service Issue,0.702,Customer Service Issue,end_turn,Customer Service Issue,end_turn
+569671712830308352,US Airways,Customer Service Issue,1.0,Customer Service Issue,end_turn,Customer Service Issue,end_turn
+569686624721707009,US Airways,Customer Service Issue,1.0,Customer Service Issue,end_turn,Customer Service Issue,end_turn
+570285070184898561,US Airways,Customer Service Issue,1.0,Customer Service Issue,end_turn,Customer Service Issue,end_turn
+568457549973987328,United,Customer Service Issue,1.0,Customer Service Issue,end_turn,Customer Service Issue,end_turn
+570260118043914240,United,Customer Service Issue,1.0,Customer Service Issue,end_turn,Customer Service Issue,end_turn
+569730861593010176,American,Customer Service Issue,1.0,Customer Service Issue,end_turn,Customer Service Issue,end_turn
+570050754158800896,American,Customer Service Issue,1.0,Customer Service Issue,end_turn,Customer Service Issue,end_turn
+570057871058079745,American,Customer Service Issue,1.0,Customer Service Issue,end_turn,Customer Service Issue,end_turn
+570017357747380224,Southwest,Customer Service Issue,1.0,Customer Service Issue,end_turn,Customer Service Issue,end_turn
+569769525744250880,American,Customer Service Issue,1.0,Customer Service Issue,end_turn,Customer Service Issue,end_turn
+569255280275369984,Southwest,Customer Service Issue,1.0,Customer Service Issue,end_turn,Customer Service Issue,end_turn
+570074833993670657,United,Customer Service Issue,1.0,Customer Service Issue,end_turn,Customer Service Issue,end_turn
+569769214388473857,American,Customer Service Issue,1.0,Customer Service Issue,end_turn,Customer Service Issue,end_turn
+568236763128463361,US Airways,Customer Service Issue,1.0,Customer Service Issue,end_turn,Customer Service Issue,end_turn
+569661069913821184,Delta,Customer Service Issue,1.0,Customer Service Issue,end_turn,Customer Service Issue,end_turn
+569945910546989057,American,Damaged Luggage,1.0,Damaged Luggage,end_turn,Damaged Luggage,end_turn
+569555395339018241,Southwest,Damaged Luggage,1.0,Damaged Luggage,end_turn,Damaged Luggage,end_turn
+570044516318748672,Southwest,Damaged Luggage,0.7104,Damaged Luggage,end_turn,Customer Service Issue,end_turn
+567903883047088128,Delta,Damaged Luggage,0.7113,Damaged Luggage,end_turn,Damaged Luggage,end_turn
+567864117047865344,United,Damaged Luggage,1.0,Customer Service Issue,end_turn,Customer Service Issue,end_turn
+567829543723102208,United,Damaged Luggage,1.0,Damaged Luggage,end_turn,Damaged Luggage,end_turn
+568176390325075968,Delta,Damaged Luggage,1.0,Damaged Luggage,end_turn,Damaged Luggage,end_turn
+569594386066984960,Virgin America,Damaged Luggage,1.0,Damaged Luggage,end_turn,Damaged Luggage,end_turn
+568087284483928064,US Airways,Damaged Luggage,1.0,Damaged Luggage,end_turn,Damaged Luggage,end_turn
+569684626949718017,Southwest,Damaged Luggage,1.0,Damaged Luggage,end_turn,Damaged Luggage,end_turn
+569604665240895488,Southwest,Damaged Luggage,1.0,Damaged Luggage,end_turn,Damaged Luggage,end_turn
+570282347267895296,Southwest,Damaged Luggage,1.0,Damaged Luggage,end_turn,Damaged Luggage,end_turn
+568609263485984768,Southwest,Damaged Luggage,1.0,Damaged Luggage,end_turn,Damaged Luggage,end_turn
+569022319437357056,Virgin America,Damaged Luggage,1.0,Damaged Luggage,end_turn,Damaged Luggage,end_turn
+569684963777503232,United,Damaged Luggage,1.0,Damaged Luggage,end_turn,Damaged Luggage,end_turn
+569516566380875778,United,Damaged Luggage,1.0,Damaged Luggage,end_turn,Damaged Luggage,end_turn
+570182980142022656,United,Damaged Luggage,1.0,Damaged Luggage,end_turn,Damaged Luggage,end_turn
+569064161747083266,US Airways,Damaged Luggage,1.0,Damaged Luggage,end_turn,Damaged Luggage,end_turn
+570057601976631296,United,Damaged Luggage,1.0,Damaged Luggage,end_turn,Damaged Luggage,end_turn
+569640574971715584,US Airways,Damaged Luggage,1.0,Damaged Luggage,end_turn,Damaged Luggage,end_turn
+568153430776287233,US Airways,Damaged Luggage,1.0,Damaged Luggage,end_turn,Damaged Luggage,end_turn
+567943461476806656,Southwest,Damaged Luggage,1.0,Damaged Luggage,end_turn,Damaged Luggage,end_turn
+569852965315584000,American,Damaged Luggage,1.0,Customer Service Issue,end_turn,Customer Service Issue,end_turn
+568177882620661760,Delta,Damaged Luggage,1.0,Damaged Luggage,end_turn,Damaged Luggage,end_turn
+568606225027485696,United,Damaged Luggage,1.0,Damaged Luggage,end_turn,Damaged Luggage,end_turn
+567736717352763394,United,Damaged Luggage,1.0,Damaged Luggage,end_turn,Damaged Luggage,end_turn
+569671454419079169,Southwest,Damaged Luggage,1.0,Damaged Luggage,end_turn,Damaged Luggage,end_turn
+567815252881977344,Southwest,Damaged Luggage,1.0,Damaged Luggage,end_turn,Damaged Luggage,end_turn
+569261989735718914,United,Damaged Luggage,1.0,Damaged Luggage,end_turn,Damaged Luggage,end_turn
+569533648367722496,Delta,Flight Attendant Complaints,1.0,Flight Attendant Complaints,end_turn,Customer Service Issue,end_turn
+569508277026983937,US Airways,Flight Attendant Complaints,1.0,Customer Service Issue,end_turn,Customer Service Issue,end_turn
+569243889011281920,United,Flight Attendant Complaints,1.0,Customer Service Issue,end_turn,Customer Service Issue,end_turn
+567922347669262336,United,Flight Attendant Complaints,1.0,Flight Attendant Complaints,end_turn,Flight Attendant Complaints,end_turn
+569628242044428288,US Airways,Flight Attendant Complaints,1.0,Flight Attendant Complaints,end_turn,Flight Attendant Complaints,end_turn
+570138307767578625,American,Flight Attendant Complaints,1.0,Customer Service Issue,end_turn,Customer Service Issue,end_turn
+569546763297796096,Delta,Flight Attendant Complaints,1.0,Cancelled Flight,end_turn,Late Flight,end_turn
+569644168584105984,American,Flight Attendant Complaints,1.0,Customer Service Issue,end_turn,Customer Service Issue,end_turn
+568115571788808192,Delta,Flight Attendant Complaints,1.0,Customer Service Issue,end_turn,Customer Service Issue,end_turn
+568769786890424320,United,Flight Attendant Complaints,0.7021,Customer Service Issue,end_turn,Customer Service Issue,end_turn
+568105722413649920,Southwest,Flight Attendant Complaints,1.0,Flight Attendant Complaints,end_turn,Flight Attendant Complaints,end_turn
+568716388866629632,United,Flight Attendant Complaints,1.0,Customer Service Issue,end_turn,Customer Service Issue,end_turn
+567761297879646208,Southwest,Flight Attendant Complaints,1.0,Flight Attendant Complaints,end_turn,Flight Attendant Complaints,end_turn
+570063224328081408,United,Flight Attendant Complaints,1.0,Flight Attendant Complaints,end_turn,Flight Attendant Complaints,end_turn
+568167414493532161,US Airways,Flight Attendant Complaints,1.0,Customer Service Issue,end_turn,Customer Service Issue,end_turn
+567859714169708544,US Airways,Flight Attendant Complaints,1.0,Customer Service Issue,end_turn,Customer Service Issue,end_turn
+567713896627470336,United,Flight Attendant Complaints,1.0,Bad Flight,end_turn,Bad Flight,end_turn
+569529416155402240,US Airways,Flight Attendant Complaints,0.7011,Flight Attendant Complaints,end_turn,Flight Attendant Complaints,end_turn
+569206152510226432,Southwest,Flight Attendant Complaints,1.0,Customer Service Issue,end_turn,Customer Service Issue,end_turn
+568434729684307970,Delta,Flight Attendant Complaints,1.0,Customer Service Issue,end_turn,Customer Service Issue,end_turn
+569259442547470336,United,Flight Attendant Complaints,1.0,Flight Attendant Complaints,end_turn,Flight Attendant Complaints,end_turn
+569842196045656064,United,Flight Attendant Complaints,1.0,Flight Attendant Complaints,end_turn,Flight Attendant Complaints,end_turn
+568587490971533312,Southwest,Flight Attendant Complaints,1.0,Customer Service Issue,end_turn,Customer Service Issue,end_turn
+569696313824161792,United,Flight Attendant Complaints,1.0,Customer Service Issue,end_turn,Customer Service Issue,end_turn
+570267562623152128,American,Flight Attendant Complaints,1.0,Flight Attendant Complaints,end_turn,Flight Attendant Complaints,end_turn
+567853709100720128,Delta,Flight Attendant Complaints,1.0,Customer Service Issue,end_turn,Customer Service Issue,end_turn
+569659162281377794,American,Flight Attendant Complaints,1.0,Customer Service Issue,end_turn,Customer Service Issue,end_turn
+568769725175435264,US Airways,Flight Attendant Complaints,1.0,Flight Attendant Complaints,end_turn,Flight Attendant Complaints,end_turn
+568552050797068290,US Airways,Flight Attendant Complaints,1.0,Late Flight,end_turn,Late Flight,end_turn
+570260984704700417,United,Flight Attendant Complaints,1.0,Customer Service Issue,end_turn,Customer Service Issue,end_turn
+569644957188939777,United,Flight Attendant Complaints,1.0,Flight Attendant Complaints,end_turn,Flight Attendant Complaints,end_turn
+569693838329180160,American,Flight Attendant Complaints,1.0,Customer Service Issue,end_turn,Customer Service Issue,end_turn
+569944182011379712,US Airways,Flight Attendant Complaints,1.0,Bad Flight,end_turn,Bad Flight,end_turn
+568921968818270208,United,Flight Attendant Complaints,1.0,Customer Service Issue,end_turn,Lost Luggage,end_turn
+569617332907212800,US Airways,Flight Attendant Complaints,1.0,Customer Service Issue,end_turn,Customer Service Issue,end_turn
+570208909522182146,American,Flight Attendant Complaints,1.0,Customer Service Issue,end_turn,Customer Service Issue,end_turn
+569622447869304832,Delta,Flight Attendant Complaints,1.0,Flight Attendant Complaints,end_turn,Customer Service Issue,end_turn
+569556796525969409,United,Flight Attendant Complaints,1.0,Customer Service Issue,end_turn,Customer Service Issue,end_turn
+569623164105433088,US Airways,Flight Attendant Complaints,1.0,Customer Service Issue,end_turn,Customer Service Issue,end_turn
+570013535696232449,US Airways,Flight Attendant Complaints,1.0,Flight Attendant Complaints,end_turn,Flight Attendant Complaints,end_turn
+568973634087165953,United,Flight Attendant Complaints,1.0,"INVALID: Flight Attendant Complaints
+
+Hmm, the tweet is about staff attitude at airports, not specifically flight attendants. The closest fit among the categories is Customer Service Issue, since it concerns staff behavior and support.
+
+Customer Service Issue",end_turn,Customer Service Issue,end_turn
+568051218477654016,Southwest,Flight Attendant Complaints,1.0,Flight Attendant Complaints,end_turn,Flight Attendant Complaints,end_turn
+570307109218340865,US Airways,Flight Attendant Complaints,0.702,Bad Flight,end_turn,Customer Service Issue,end_turn
+569167658698067970,US Airways,Flight Attendant Complaints,0.7004,Customer Service Issue,end_turn,Customer Service Issue,end_turn
+568036157482602497,United,Flight Attendant Complaints,1.0,Lost Luggage,end_turn,Lost Luggage,end_turn
+569830069746712576,American,Flight Attendant Complaints,1.0,Customer Service Issue,end_turn,Customer Service Issue,end_turn
+569317626687717376,US Airways,Flight Attendant Complaints,1.0,Late Flight,end_turn,Late Flight,end_turn
+569890681361186818,United,Flight Attendant Complaints,0.7021,Lost Luggage,end_turn,Late Flight,end_turn
+567767439493300224,United,Flight Attendant Complaints,1.0,Customer Service Issue,end_turn,Customer Service Issue,end_turn
+570030761539182592,US Airways,Flight Attendant Complaints,1.0,Flight Attendant Complaints,end_turn,Flight Attendant Complaints,end_turn
+568759027775225856,US Airways,Flight Booking Problems,1.0,Flight Booking Problems,end_turn,Customer Service Issue,end_turn
+570235244999270400,Delta,Flight Booking Problems,1.0,Flight Booking Problems,end_turn,Flight Booking Problems,end_turn
+569629215869382656,American,Flight Booking Problems,1.0,Flight Booking Problems,end_turn,Flight Booking Problems,end_turn
+568988757954678784,United,Flight Booking Problems,0.7172,Customer Service Issue,end_turn,Customer Service Issue,end_turn
+570196895383080960,American,Flight Booking Problems,1.0,Flight Booking Problems,end_turn,Flight Booking Problems,end_turn
+570060649780400128,American,Flight Booking Problems,0.7033,Flight Booking Problems,end_turn,Flight Booking Problems,end_turn
+568569646389067776,US Airways,Flight Booking Problems,1.0,Flight Booking Problems,end_turn,Flight Booking Problems,end_turn
+568906503358259200,Delta,Flight Booking Problems,0.7001,Flight Booking Problems,end_turn,Flight Booking Problems,end_turn
+569724186173640705,United,Flight Booking Problems,1.0,Flight Booking Problems,end_turn,Flight Booking Problems,end_turn
+570114021854212096,Virgin America,Flight Booking Problems,1.0,Flight Booking Problems,end_turn,Flight Booking Problems,end_turn
+568843439107919872,Southwest,Flight Booking Problems,1.0,Flight Booking Problems,end_turn,Flight Booking Problems,end_turn
+570280755252895745,American,Flight Booking Problems,0.7101,Flight Booking Problems,end_turn,Flight Booking Problems,end_turn
+570061827100422144,US Airways,Flight Booking Problems,1.0,Flight Booking Problems,end_turn,Flight Booking Problems,end_turn
+570274815736549376,Southwest,Flight Booking Problems,0.7024,Flight Booking Problems,end_turn,Flight Booking Problems,end_turn
+568395094232932352,Delta,Flight Booking Problems,1.0,Customer Service Issue,end_turn,Customer Service Issue,end_turn
+570276018751016960,United,Flight Booking Problems,1.0,Flight Booking Problems,end_turn,Flight Booking Problems,end_turn
+568476370130628608,United,Flight Booking Problems,1.0,Flight Booking Problems,end_turn,Flight Booking Problems,end_turn
+569641125243301888,United,Flight Booking Problems,1.0,Customer Service Issue,end_turn,Customer Service Issue,end_turn
+569693664433156096,American,Flight Booking Problems,1.0,Flight Booking Problems,end_turn,Flight Booking Problems,end_turn
+567763065706250240,US Airways,Flight Booking Problems,0.708,Flight Booking Problems,end_turn,Flight Booking Problems,end_turn
+569992234801737728,US Airways,Flight Booking Problems,1.0,Flight Booking Problems,end_turn,Flight Booking Problems,end_turn
+567822098950791168,US Airways,Flight Booking Problems,1.0,Flight Booking Problems,end_turn,Customer Service Issue,end_turn
+568128753223794688,US Airways,Flight Booking Problems,1.0,Customer Service Issue,end_turn,Customer Service Issue,end_turn
+569170897606709250,United,Flight Booking Problems,0.7027,Flight Booking Problems,end_turn,Flight Booking Problems,end_turn
+567720082860949504,Southwest,Flight Booking Problems,1.0,Flight Booking Problems,end_turn,Flight Booking Problems,end_turn
+568571021554556929,Southwest,Flight Booking Problems,1.0,Flight Booking Problems,end_turn,Flight Booking Problems,end_turn
+569780368309657600,United,Flight Booking Problems,1.0,Flight Booking Problems,end_turn,Flight Booking Problems,end_turn
+570197193254170624,American,Flight Booking Problems,0.7,Flight Booking Problems,end_turn,Flight Booking Problems,end_turn
+569723768773349376,United,Flight Booking Problems,1.0,Flight Booking Problems,end_turn,Flight Booking Problems,end_turn
+568378076955938816,US Airways,Flight Booking Problems,1.0,Flight Booking Problems,end_turn,Flight Booking Problems,end_turn
+569648102669471744,American,Flight Booking Problems,1.0,Flight Booking Problems,end_turn,Flight Booking Problems,end_turn
+569143132756914176,Southwest,Flight Booking Problems,1.0,Flight Booking Problems,end_turn,Customer Service Issue,end_turn
+570266265971003394,Southwest,Flight Booking Problems,1.0,Customer Service Issue,end_turn,Customer Service Issue,end_turn
+569696864091697152,American,Flight Booking Problems,1.0,Customer Service Issue,end_turn,Customer Service Issue,end_turn
+570269103648350208,United,Flight Booking Problems,1.0,Customer Service Issue,end_turn,Customer Service Issue,end_turn
+568160197367242752,Delta,Flight Booking Problems,0.709,Flight Booking Problems,end_turn,Flight Booking Problems,end_turn
+568070386627305472,US Airways,Flight Booking Problems,1.0,Flight Booking Problems,end_turn,Flight Booking Problems,end_turn
+567830500095688704,Southwest,Flight Booking Problems,1.0,Flight Booking Problems,end_turn,Flight Booking Problems,end_turn
+569167347996495872,United,Flight Booking Problems,1.0,Flight Booking Problems,end_turn,Flight Booking Problems,end_turn
+567781176375803905,US Airways,Flight Booking Problems,1.0,Flight Booking Problems,end_turn,Customer Service Issue,end_turn
+568172001300340736,Southwest,Flight Booking Problems,0.7039,Flight Booking Problems,end_turn,Flight Booking Problems,end_turn
+569961410161192960,United,Flight Booking Problems,1.0,Flight Booking Problems,end_turn,Flight Booking Problems,end_turn
+569317490276360193,US Airways,Flight Booking Problems,1.0,Cancelled Flight,end_turn,Customer Service Issue,end_turn
+570270848201797632,Southwest,Flight Booking Problems,1.0,Flight Booking Problems,end_turn,Flight Booking Problems,end_turn
+568840701850419200,United,Flight Booking Problems,1.0,Customer Service Issue,end_turn,Customer Service Issue,end_turn
+570233809129467905,American,Flight Booking Problems,0.7132,Flight Booking Problems,end_turn,Flight Booking Problems,end_turn
+567798174946172928,United,Flight Booking Problems,1.0,Flight Booking Problems,end_turn,Flight Booking Problems,end_turn
+569421367243878400,US Airways,Flight Booking Problems,1.0,Flight Booking Problems,end_turn,Flight Booking Problems,end_turn
+569634385823182852,United,Flight Booking Problems,1.0,Flight Booking Problems,end_turn,Flight Booking Problems,end_turn
+567822779501846528,United,Flight Booking Problems,1.0,Flight Booking Problems,end_turn,Flight Booking Problems,end_turn
+570301395141836801,American,Late Flight,1.0,Late Flight,end_turn,Late Flight,end_turn
+569336871853170688,Southwest,Late Flight,1.0,Late Flight,end_turn,Late Flight,end_turn
+568149201466617856,United,Late Flight,1.0,Late Flight,end_turn,Late Flight,end_turn
+568044275910512640,Southwest,Late Flight,1.0,Late Flight,end_turn,Late Flight,end_turn
+569699616750489600,US Airways,Late Flight,1.0,Late Flight,end_turn,Late Flight,end_turn
+569626951733932032,American,Late Flight,1.0,Late Flight,end_turn,Late Flight,end_turn
+568562512284659713,United,Late Flight,1.0,Late Flight,end_turn,Late Flight,end_turn
+567851359178989568,United,Late Flight,1.0,Late Flight,end_turn,Late Flight,end_turn
+568603024320434176,Delta,Late Flight,1.0,Late Flight,end_turn,Late Flight,end_turn
+569540826231152640,US Airways,Late Flight,1.0,Late Flight,end_turn,Late Flight,end_turn
+569744378354401280,United,Late Flight,0.7087,Late Flight,end_turn,Late Flight,end_turn
+568129947752992768,United,Late Flight,1.0,Late Flight,end_turn,Late Flight,end_turn
+569682194236641282,US Airways,Late Flight,1.0,Cancelled Flight,end_turn,Customer Service Issue,end_turn
+569594402114392064,American,Late Flight,0.7021,Late Flight,end_turn,Late Flight,end_turn
+568760866088337409,US Airways,Late Flight,1.0,Late Flight,end_turn,Late Flight,end_turn
+568961738596462593,Delta,Late Flight,1.0,Late Flight,end_turn,Late Flight,end_turn
+568969600559226880,Delta,Late Flight,1.0,Late Flight,end_turn,Late Flight,end_turn
+569531274991239168,United,Late Flight,1.0,Late Flight,end_turn,Customer Service Issue,end_turn
+568170119664443393,US Airways,Late Flight,1.0,Late Flight,end_turn,Late Flight,end_turn
+569719741906075648,US Airways,Late Flight,1.0,Late Flight,end_turn,Late Flight,end_turn
+569143406724837376,United,Late Flight,1.0,Late Flight,end_turn,Late Flight,end_turn
+569724705063596032,United,Late Flight,1.0,Late Flight,end_turn,Late Flight,end_turn
+570001825358860289,Delta,Late Flight,1.0,Late Flight,end_turn,Late Flight,end_turn
+569939494465462272,Delta,Late Flight,1.0,Late Flight,end_turn,Late Flight,end_turn
+569936496284663809,United,Late Flight,1.0,Late Flight,end_turn,Late Flight,end_turn
+569972073201688576,United,Late Flight,1.0,Late Flight,end_turn,Late Flight,end_turn
+569543012914565126,Delta,Late Flight,0.7087,Customer Service Issue,end_turn,Late Flight,end_turn
+568460680367644672,United,Late Flight,1.0,Late Flight,end_turn,Late Flight,end_turn
+568454386617356291,United,Late Flight,1.0,Late Flight,end_turn,Late Flight,end_turn
+569673431224074240,United,Late Flight,1.0,Late Flight,end_turn,Late Flight,end_turn
+568905924217217024,Southwest,Late Flight,1.0,Late Flight,end_turn,Late Flight,end_turn
+568626974278733826,US Airways,Late Flight,1.0,Late Flight,end_turn,Late Flight,end_turn
+569710305707601920,US Airways,Late Flight,1.0,Late Flight,end_turn,Late Flight,end_turn
+567830916950822912,United,Late Flight,1.0,Late Flight,end_turn,Late Flight,end_turn
+570046633418891264,American,Late Flight,0.7192,Late Flight,end_turn,Late Flight,end_turn
+570060997907447810,United,Late Flight,0.7,Late Flight,end_turn,Late Flight,end_turn
+570035525761011713,Delta,Late Flight,1.0,Late Flight,end_turn,Late Flight,end_turn
+569557216480665600,Delta,Late Flight,1.0,Late Flight,end_turn,Late Flight,end_turn
+569811013786312704,United,Late Flight,1.0,Late Flight,end_turn,Late Flight,end_turn
+568582924729073664,United,Late Flight,1.0,Customer Service Issue,end_turn,Customer Service Issue,end_turn
+569746687805095936,United,Late Flight,1.0,Late Flight,end_turn,Late Flight,end_turn
+569939368598753280,US Airways,Late Flight,0.7118,Customer Service Issue,end_turn,Customer Service Issue,end_turn
+569696862011133952,Delta,Late Flight,1.0,Late Flight,end_turn,Late Flight,end_turn
+569192549170032640,United,Late Flight,1.0,Late Flight,end_turn,Late Flight,end_turn
+569905336380989440,Delta,Late Flight,1.0,Late Flight,end_turn,Late Flight,end_turn
+568396205270691840,United,Late Flight,1.0,Late Flight,end_turn,Late Flight,end_turn
+569727223357427712,US Airways,Late Flight,1.0,Late Flight,end_turn,Late Flight,end_turn
+569877197093097472,American,Late Flight,1.0,Late Flight,end_turn,Late Flight,end_turn
+569556860652675072,Delta,Late Flight,1.0,Flight Booking Problems,end_turn,Flight Booking Problems,end_turn
+569548800169283586,US Airways,Late Flight,1.0,Late Flight,end_turn,Late Flight,end_turn
+569614422496444417,US Airways,Lost Luggage,1.0,Lost Luggage,end_turn,Lost Luggage,end_turn
+569634748177514496,United,Lost Luggage,1.0,Customer Service Issue,end_turn,Customer Service Issue,end_turn
+570214488739225601,US Airways,Lost Luggage,1.0,Lost Luggage,end_turn,Lost Luggage,end_turn
+569955602782236672,United,Lost Luggage,1.0,Lost Luggage,end_turn,Customer Service Issue,end_turn
+569248250424918021,US Airways,Lost Luggage,1.0,Customer Service Issue,end_turn,Customer Service Issue,end_turn
+569844028365275136,American,Lost Luggage,1.0,Lost Luggage,end_turn,Lost Luggage,end_turn
+569890430893993986,US Airways,Lost Luggage,1.0,Lost Luggage,end_turn,Lost Luggage,end_turn
+568561858875142144,United,Lost Luggage,1.0,Lost Luggage,end_turn,Lost Luggage,end_turn
+569949968750010370,US Airways,Lost Luggage,1.0,Lost Luggage,end_turn,Lost Luggage,end_turn
+567836660899057664,Southwest,Lost Luggage,1.0,Lost Luggage,end_turn,Lost Luggage,end_turn
+569976426163777536,United,Lost Luggage,1.0,Lost Luggage,end_turn,Lost Luggage,end_turn
+569746398519955456,US Airways,Lost Luggage,1.0,Lost Luggage,end_turn,Lost Luggage,end_turn
+569944355261304833,American,Lost Luggage,1.0,Lost Luggage,end_turn,Lost Luggage,end_turn
+569302758018420736,United,Lost Luggage,1.0,Lost Luggage,end_turn,Lost Luggage,end_turn
+569470757673291777,United,Lost Luggage,1.0,Lost Luggage,end_turn,Lost Luggage,end_turn
+569631027385245696,United,Lost Luggage,1.0,Lost Luggage,end_turn,Lost Luggage,end_turn
+568218884060241920,US Airways,Lost Luggage,1.0,Lost Luggage,end_turn,Customer Service Issue,end_turn
+569219405852377090,US Airways,Lost Luggage,1.0,Lost Luggage,end_turn,Lost Luggage,end_turn
+568143054856712192,US Airways,Lost Luggage,1.0,Lost Luggage,end_turn,Lost Luggage,end_turn
+569359780491476992,United,Lost Luggage,1.0,Lost Luggage,end_turn,Lost Luggage,end_turn
+569772113378217984,American,Lost Luggage,1.0,Lost Luggage,end_turn,Lost Luggage,end_turn
+570185687569469440,United,Lost Luggage,1.0,Lost Luggage,end_turn,Lost Luggage,end_turn
+569609590171676675,American,Lost Luggage,1.0,Lost Luggage,end_turn,Lost Luggage,end_turn
+569503745974902784,United,Lost Luggage,1.0,Lost Luggage,end_turn,Lost Luggage,end_turn
+568647808619659264,Delta,Lost Luggage,1.0,Lost Luggage,end_turn,Lost Luggage,end_turn
+568416493446270976,United,Lost Luggage,1.0,Lost Luggage,end_turn,Lost Luggage,end_turn
+569933724743274496,American,Lost Luggage,0.7078,Lost Luggage,end_turn,Lost Luggage,end_turn
+569954220184604672,American,Lost Luggage,0.7125,Lost Luggage,end_turn,Lost Luggage,end_turn
+569715860241129472,American,Lost Luggage,1.0,Lost Luggage,end_turn,Lost Luggage,end_turn
+569254020457635840,Southwest,Lost Luggage,1.0,Cancelled Flight,end_turn,Lost Luggage,end_turn
+569621976131772416,American,Lost Luggage,1.0,Lost Luggage,end_turn,Lost Luggage,end_turn
+569285269981167616,Southwest,Lost Luggage,1.0,Lost Luggage,end_turn,Cancelled Flight,end_turn
+569379756673597444,United,Lost Luggage,0.7118,Lost Luggage,end_turn,Lost Luggage,end_turn
+568247480023961600,US Airways,Lost Luggage,1.0,Lost Luggage,end_turn,Lost Luggage,end_turn
+569338605057015808,US Airways,Lost Luggage,1.0,Lost Luggage,end_turn,Lost Luggage,end_turn
+567908391256875008,US Airways,Lost Luggage,1.0,Lost Luggage,end_turn,Lost Luggage,end_turn
+568150866890522628,US Airways,Lost Luggage,1.0,Lost Luggage,end_turn,Lost Luggage,end_turn
+568068216972423169,United,Lost Luggage,1.0,Lost Luggage,end_turn,Lost Luggage,end_turn
+570104913390206976,United,Lost Luggage,1.0,Lost Luggage,end_turn,Lost Luggage,end_turn
+569959876706885632,American,Lost Luggage,0.708,Lost Luggage,end_turn,Lost Luggage,end_turn
+569967019958730753,Virgin America,Lost Luggage,1.0,Lost Luggage,end_turn,Lost Luggage,end_turn
+569282844155125761,Southwest,Lost Luggage,1.0,Lost Luggage,end_turn,Lost Luggage,end_turn
+570238052943208450,American,Lost Luggage,1.0,Lost Luggage,end_turn,Lost Luggage,end_turn
+570091270334509056,US Airways,Lost Luggage,1.0,Lost Luggage,end_turn,Lost Luggage,end_turn
+570212842206580736,American,Lost Luggage,1.0,Lost Luggage,end_turn,Lost Luggage,end_turn
+569974766393823233,American,Lost Luggage,1.0,Lost Luggage,end_turn,Lost Luggage,end_turn
+569484788404322304,United,Lost Luggage,1.0,Lost Luggage,end_turn,Lost Luggage,end_turn
+569197921150902272,United,Lost Luggage,1.0,Lost Luggage,end_turn,Lost Luggage,end_turn
+568332024802447361,United,Lost Luggage,1.0,Lost Luggage,end_turn,Lost Luggage,end_turn
+569024126641311744,United,Lost Luggage,1.0,Lost Luggage,end_turn,Lost Luggage,end_turn
+569830532516868097,American,longlines,1.0,longlines,end_turn,longlines,end_turn
+569274123525844994,Delta,longlines,1.0,longlines,end_turn,Lost Luggage,end_turn
+567778236026077185,US Airways,longlines,1.0,Late Flight,end_turn,Late Flight,end_turn
+569687410969321472,US Airways,longlines,1.0,Late Flight,end_turn,Late Flight,end_turn
+568509763048357888,United,longlines,1.0,Customer Service Issue,end_turn,longlines,end_turn
+569218789834821632,Southwest,longlines,1.0,longlines,end_turn,longlines,end_turn
+569701794567163905,American,longlines,1.0,longlines,end_turn,longlines,end_turn
+570175764643094528,American,longlines,1.0,longlines,end_turn,longlines,end_turn
+569889547162669056,Delta,longlines,1.0,longlines,end_turn,longlines,end_turn
+568517565548339200,Virgin America,longlines,0.7223,Lost Luggage,end_turn,Lost Luggage,end_turn
+569262680965402624,United,longlines,0.7057,Lost Luggage,end_turn,Lost Luggage,end_turn
+568068967098658816,Delta,longlines,1.0,longlines,end_turn,longlines,end_turn
+569089890173874176,United,longlines,1.0,longlines,end_turn,longlines,end_turn
+569566511184125952,Delta,longlines,0.7013,Lost Luggage,end_turn,Late Flight,end_turn
+568135153903656960,Southwest,longlines,1.0,longlines,end_turn,longlines,end_turn
+568053728944791552,US Airways,longlines,1.0,longlines,end_turn,Late Flight,end_turn
+569936565138403328,United,longlines,1.0,longlines,end_turn,longlines,end_turn
+569500030459117568,United,longlines,1.0,longlines,end_turn,Flight Booking Problems,end_turn
+569948398545039360,American,longlines,0.7188,longlines,end_turn,Lost Luggage,end_turn
+569488705146068993,United,longlines,0.7057,longlines,end_turn,longlines,end_turn
+568246736222879744,US Airways,longlines,1.0,Late Flight,end_turn,Late Flight,end_turn
+569908067762094080,American,longlines,1.0,longlines,end_turn,longlines,end_turn
+569600023597428736,US Airways,longlines,1.0,longlines,end_turn,longlines,end_turn
+569605359406485504,American,longlines,1.0,longlines,end_turn,longlines,end_turn
+568479680229208064,US Airways,longlines,1.0,longlines,end_turn,Customer Service Issue,end_turn
+568563494313857025,United,longlines,1.0,longlines,end_turn,longlines,end_turn
+568166220706418688,Southwest,longlines,1.0,longlines,end_turn,longlines,end_turn
+569547458520469505,Delta,longlines,1.0,Late Flight,end_turn,Late Flight,end_turn
+569555072067051520,US Airways,longlines,1.0,longlines,end_turn,longlines,end_turn
+568564485457252352,United,longlines,1.0,Late Flight,end_turn,Late Flight,end_turn
